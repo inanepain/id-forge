@@ -332,8 +332,8 @@ class UUIDTool {
         // Output the 36-character UUID.
         return $data
                 |> bin2hex(...)
-                |> (static fn($x) => str_split($x, 4))
-                |> (static fn($x) => vsprintf('%s%s-%s-%s-%s-%s%s%s', $x));
+                |> str_split(?, 4)
+                |> vsprintf('%s%s-%s-%s-%s-%s%s%s', ?);
     }
 
     /**
@@ -396,7 +396,7 @@ class UUIDTool {
 
         return vsprintf('%s%s-%s-%s-%s-%s%s%s', str_split($epoch_ms
                 |> dechex(...)
-                |> (static fn($x) => substr($x, 0, 12))
+                |> substr(?, 0, 12)
                 |> (static fn($x) => str_pad($x, 12, '0', STR_PAD_LEFT) . bin2hex($data)), 4));
     }
     #endregion UUID Generators

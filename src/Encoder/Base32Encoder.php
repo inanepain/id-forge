@@ -64,7 +64,7 @@ class Base32Encoder extends AbstractEncoder {
             $binary .= $char
                     |> ord(...)
                     |> decbin(...)
-                    |> (static fn($x) => str_pad($x, 8, '0', STR_PAD_LEFT));
+                    |> str_pad(?, 8, '0', STR_PAD_LEFT);
         }
 
         $encoded = '';

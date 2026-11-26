@@ -61,8 +61,8 @@ class UUIDGenerator extends AbstractIdGenerator {
 
         return $bytes
                 |> bin2hex(...)
-                |> (static fn($x) => str_split($x, 4))
-                |> (static fn($x) => vsprintf('%s%s-%s-%s-%s-%s%s%s', $x));
+                |> str_split(?, 4)
+                |> vsprintf('%s%s-%s-%s-%s-%s%s%s', ?);
     }
 
     /**

@@ -202,7 +202,7 @@ class ULIDGenerator extends AbstractIdGenerator {
                         |> ord(...)
                         |> decbin(...)
                         |> (static fn($x) => str_pad($x, 8, '0', STR_PAD_LEFT)), $x))
-                |> (static fn($x) => implode('', $x));
+                |> implode('', ?);
         $encoded = '';
         for($i = 0; $i < 80; $i += 5) {
             $encoded .= $this->config[bindec(substr($binary, $i, 5))];
