@@ -4,6 +4,7 @@
  * Inane: IdForge
  * Inane Encoder & ID Library
  * $Id$
+ *
  * $Date$
  * PHP version 8.5
  * Provides configuration values for encoders, primarily the alphabet and its
